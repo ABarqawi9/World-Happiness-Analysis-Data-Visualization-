@@ -38,12 +38,14 @@ Python, pandas, Matplotlib, seaborn, squarify and Jupyter Notebook
 ```bash
 git clone https://github.com/ABarqawi9/World-Happiness-Analysis-Data-Visualization-.git
 cd World-Happiness-Analysis-Data-Visualization-
+python3 -m venv .venv
+source .venv/bin/activate
 pip install pandas numpy matplotlib seaborn squarify notebook
 cp "2020 dataset.csv" 2020.csv
 jupyter notebook main.ipynb
 ```
 
-The copy step is needed because the notebook loads the data from a file named `2020.csv`.
+The copy step is needed because the notebook loads the data from a file named `2020.csv`. On Windows, use `python` instead of `python3` and activate the environment with `.venv\Scripts\activate`.
 
 ## Repository contents
 
